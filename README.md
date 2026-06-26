@@ -1,64 +1,95 @@
-# AMAZON-STOCK-ANALYSIS-DASHBOARD
-📌 Project Overview
+# AMAZON STOCK ANALYSIS DASHBOARD 📊
 
-This project focuses on analyzing Amazon stock market data using Excel Data Analytics techniques. The dashboard provides insights into stock performance, price trends, trading volume, and yearly/monthly patterns through interactive visualizations.
+![Amazon Stock Analysis Dashboard](image.png)
 
-The main objective is to transform raw stock data into meaningful business insights using Pivot Tables, Charts, and Dashboard Design.
+## 📌 Project Overview
 
-📊 Dashboard Features
-1. Stock Price Summary
-Average High Price
-Average Low Price
-Average Opening Price
-Average Closing Price
-2. Monthly Stock Analysis
-Monthly average adjusted closing price
-Comparison of stock performance across different months
-3. Trading Volume Analysis
-Analysis of trading volume trends
-Identifies high and low trading activity periods
-4. Day-Wise Stock Performance
-Comparison of stock prices based on weekdays
-High vs Low price analysis
-5. Open & Close Price Analysis
-Comparison between opening and closing prices
-Helps understand daily market movement
-6. Yearly Stock Trend Analysis
-Visualizes long-term stock growth pattern
-Identifies yearly performance changes
-🛠️ Tools & Technologies Used
-Microsoft Excel
-Pivot Tables
-Pivot Charts
-Data Cleaning
-Data Visualization
-Dashboard Design
-📂 Workflow
-Import stock dataset into Excel
-Clean and format raw data
-Create calculated fields (Day, Month, Year)
-Build Pivot Tables
-Create charts and visualizations
-Design interactive dashboard
-Analyze stock trends and insights
-📈 Key Insights
-Average stock price performance can be tracked using summary metrics.
-Trading volume helps identify market activity patterns.
-Yearly trends show overall stock growth movement.
-Daily and monthly analysis helps understand price fluctuations.
-🚀 Future Improvements
-Add real-time stock data integration
-Create interactive Power BI dashboard
-Apply Machine Learning for stock prediction
-Add financial indicators (Moving Average, RSI, etc.)
-👨‍💻 Author
+This project is an **Amazon Stock Analysis Dashboard** created using Microsoft Excel.  
+The dashboard converts raw stock market data into meaningful insights using data cleaning, pivot tables, pivot charts, and data visualization techniques.
 
-Gurnoor
-Data Analytics | Machine Learning | AI Enthusiast
+The objective of this project is to analyze Amazon stock performance, identify trends, and understand price movements over time.
 
-📌 Project Title Options
-Amazon Stock Market Analysis Dashboard Using Excel
-Amazon Stock Performance Analytics Dashboard
-Stock Market Trend Analysis & Visualization
-Amazon Financial Data Analysis Project
-Excel-Based Stock Analytics Dashboard
+---
+
+## 📊 Dashboard Features
+
+### 📈 Stock Price Summary
+- Average High Price
+- Average Low Price
+- Average Opening Price
+- Average Closing Price
+
+### 📅 Monthly Analysis
+- Monthly average adjusted closing price
+- Comparison of stock performance across different months
+
+### 📦 Trading Volume Analysis
+- Volume trend analysis
+- Identifying high and low trading activity periods
+
+### 📆 Day-Wise Performance
+- High and Low price comparison by weekdays
+- Analysis of daily market behavior
+
+### 🔄 Open vs Close Analysis
+- Comparison between opening and closing prices
+- Understanding daily stock movement
+
+### 📈 Yearly Trend Analysis
+- Long-term stock growth visualization
+- Year-wise performance analysis
+
+---
+
+## 🛠️ Tools Used
+
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Data Cleaning
+- Data Visualization
+- Dashboard Design
+
+---
+
+## ⚙️ Project Workflow
+
+1. Imported Amazon stock dataset
+2. Cleaned and formatted data
+3. Created calculated fields:
+   - Day
+   - Month
+   - Year
+4. Created Pivot Tables
+5. Developed charts and visualizations
+6. Designed interactive dashboard
+7. Extracted insights from stock trends
+
+---
+
+## 📌 Key Insights
+
+- Analyzed average stock prices using summary metrics
+- Identified monthly and yearly stock trends
+- Compared opening and closing prices
+- Studied trading volume patterns
+- Visualized stock performance changes over time
+
+---
+
+## 🚀 Future Improvements
+
+- Real-time stock data integration
+- Power BI interactive dashboard
+- Machine Learning based stock prediction
+- Advanced financial indicators:
+  - Moving Average
+  - RSI
+  - Trend Analysis
+
+---
+
+## 👨‍💻 Author
+
+**Gurnoor**  
+Data Analytics | AI/ML Enthusiast
