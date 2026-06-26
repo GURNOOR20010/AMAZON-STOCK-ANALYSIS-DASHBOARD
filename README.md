@@ -1,6 +1,6 @@
 # AMAZON STOCK ANALYSIS DASHBOARD 📊
 
-![Amazon Stock Analysis Dashboard](image.png)
+[![Amazon Stock Analysis Dashboard](image.png)](https://github.com/GURNOOR20010/AMAZON-STOCK-ANALYSIS-DASHBOARD/blob/main/amazon%20stock%20analysis.png)
 
 ## 📌 Project Overview
 
